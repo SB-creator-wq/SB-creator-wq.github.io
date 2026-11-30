@@ -157,8 +157,12 @@ Wir haben heute versucht den Arduino R4 Wifi mit der Arduino io t Cloud Remote z
 
 Wir verbinden den Arduino R4 Wifi nun mit Blynk anstatt der Arduino Cloud, da Blynk uns mehr Features bietet.
 
-## Tag 22: Verbindung mit Arduino io t Cloud Remote 17.11.2026
+## Tag 22: Verbindung mit Blynk 17.11.2026
 
 Heute sind wir weiter gekommen mit der Verbindung aber sie ist immer noch nicht fertig.
 
 Heute haben wir das basis Modell unserer App mit Blynk zum laufen gebracht, danach haben wir uns weiter mit dem Design beschäftigt und den Code durch Hinweise/Anmerkungen versucht verständlicher zu machen
+
+## Tag 23: Verbesserung der Blynk Verbindung 30.11.2026
+
+Heute haben wir versucht ein Schieberegler einzubauen, womit man die Masse an Essen ändern kann. Wir haben Fortschritte gemacht müssen aber noch an den Messungen für die jeweilige Grammanzahl an Essen machen.
