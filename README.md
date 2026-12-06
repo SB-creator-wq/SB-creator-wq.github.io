@@ -206,4 +206,6 @@ Morgen müssen wir das Projekt abgeben. Wir haben es geschafft die Blynk Verbind
 #define BLYNK_TEMPLATE_NAME "DEIN_TEMPLATE_NAME"
 #define BLYNK_AUTH_TOKEN "DEIN_AUTH_TOKEN"
 
-,zu errichten und konnten schließlich auch den Silber einfügen und Uhrzeitregler, die zu bestimmten Zeiten den Servo drehen. Das Projekt ist nicht perfekt, aber ein unserer Meinung nach sehr guter Beta-Stand.
+,zu errichten und konnten schließlich auch den Silber einfügen und Uhrzeitregler, die zu bestimmten Zeiten den Servo drehen. Das Projekt ist nicht perfekt, aber ein unserer Meinung nach sehr guter Beta-Stand. 
+
+Den ganzen Code (einschließlich Erklärungen) sowie die 3D-Druck Datei findet ihr in unsererem Produkt-Website Repository. 
