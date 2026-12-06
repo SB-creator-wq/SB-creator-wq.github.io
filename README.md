@@ -208,3 +208,9 @@ Morgen müssen wir das Projekt abgeben. Wir haben es geschafft, die Blynk-Verbin
 #define BLYNK_TEMPLATE_ID "DEINE_TEMPLATE_ID"
 #define BLYNK_TEMPLATE_NAME "DEIN_TEMPLATE_NAME"
 #define BLYNK_AUTH_TOKEN "DEIN_AUTH_TOKEN"
+
+```
+,zu erreichen. Wir konnten zusätzlich den Slider einbauen der nun aber nur die Zeit in der sich der Servo dreht kontrolliert. Wir konnten auch Zeitstempel einfügen über die man den Servo zu bestimmten Zeitpunkten drehen lassen kann.
+
+Alles in allem ist unser Projekt nicht perfekt, aber eine gute Beta. Der Code mit Anmerkungen und alle 3D-Druck Dateien sind in unserem Produkt-Website Repository zu finden.
+
