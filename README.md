@@ -115,7 +115,7 @@ Das Produkt ist ziemlich zufriedenstellend, nur am Boden des Tornillos hatte der
 
 Heute drucken wir das Gehäuse des Tornillos in 0.5 Größe.
 
-<img src="Base.png">
+<img src="base.png">
 <img src="PHOTO-2026-12-06-18-29-24">
 
 Das Gehäuse ist sehr gut rausgekommen und passt perfekt mit dem Tornillo zusammen, obwohl die Rundungen von diesem nicht perfekt rausgekommen sind.
