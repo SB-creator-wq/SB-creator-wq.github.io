@@ -1,43 +1,76 @@
 <p style="font-size: 50 px;">Automatische Hundefuttermaschine</p>
 
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=007acc&height=120&section=header&text=Automatische%20Hundefuttermaschine&fontSize=34&fontColor=ffffff" alt="Automatische Hundefuttermaschine" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Projekt-Physikprofilseminar-007acc?style=flat-square" alt="Projekt" />
+  <img src="https://img.shields.io/badge/Hardware-Arduino%20UNO%20R4%20WiFi-00979D?style=flat-square" alt="Arduino UNO R4 WiFi" />
+  <img src="https://img.shields.io/badge/IoT-Blynk-23C48E?style=flat-square" alt="Blynk" />
+  <img src="https://img.shields.io/badge/CAD-Tinkercad%20%2F%203D--Druck-555555?style=flat-square" alt="3D-Druck" />
+</p>
+
+> **Projektblog · Physikprofilseminar (1. Halbjahr)**  
+> Entwicklung einer automatischen Hundefuttermaschine mit Tornillo-Schneckenförderer, 3D-gedruckten Teilen und App-Steuerung über Blynk.
+
 ---
-<details> 
- <summary><h1>Vorwort</h1> </summary> 
- * [Vorwort](#vorwort)
-</details>
-<details>
-<summary> <h1>August</summary>
 
-* [18.08.2026](#tag-1-einführung-github--18082026)
-* [24.08.2026](#tag-2-themasuche--24082026)
-* [25.08.2026](#tag-3-recherche--25082026)
-* [31.08.2026](#tag-4-recherche--31082026)
+## Inhaltsverzeichnis
+
+<details open>
+  <summary><strong>Vorwort</strong></summary>
+
+  - [Vorwort](#vorwort)
 </details>
 
-<details>
-<summary> <h1>September</summary>
+<details open>
+  <summary><strong>August</strong></summary>
 
-* [01.09.2026](#tag-5-3d-modellierung--01092026)  
-* [07.09.2026](#tag-6-3d-modellierung--07092026)
-* [08.09.2026](#tag-7-einführung-in-arduinos--08092026)
-* [08.09.2026](#tag-8-schaltkreisdesign--08092026)
-* [08.09.2026](#tag-9-schaltkreisdesign--08092026)
-* [08.09.2026](#tag-10-schaltkreisdesign--08092026)
-* [08.09.2026](#tag-11-schaltkreisdesign--08092026)
-* [08.09.2026](#tag-12-schaltkreisdesign--08092026)
-* [08.09.2026](#tag-13-schaltkreisdesign--08092026)
+  - [18.08.2026 – Tag 1: Einführung GitHub](#tag-1-einführung-github--18082026)
+  - [24.08.2026 – Tag 2: Themasuche](#tag-2-themasuche--24082026)
+  - [25.08.2026 – Tag 3: Recherche](#tag-3-recherche--25082026)
+  - [31.08.2026 – Tag 4: Recherche](#tag-4-recherche--31082026)
 </details>
 
-<details>
-<summary> <h1>November</summary>
+<details open>
+  <summary><strong>September</strong></summary>
 
-* [02.11.2026](#tag-18-app-design--02112026)  
-* [03.11.2026](#tag-6-3d-modellierung--07092026)
-* [09.11.2026](#tag-7-einführung-in-arduinos--08092026)
+  - [01.09.2026 – Tag 5: 3D-Modellierung](#tag-5-3d-modellierung--01092026)
+  - [07.09.2026 – Tag 6: 3D-Modellierung](#tag-6-3d-modellierung--07092026)
+  - [08.09.2026 – Tag 7: Einführung in Arduinos](#tag-7-einführung-in-arduinos--08092026)
+  - [14.09.2026 – Tag 8: Einführung in Arduinos](#tag-8-einführung-in-arduinos--14092026)
+  - [15.09.2026 – Tag 9: Einführung in Arduinos](#tag-9-einführung-in-arduinos--15092026)
+  - [21.09.2026 – Tag 10: Einführung in Arduinos](#tag-10-einführung-in-arduinos--21092026)
+  - [22.09.2026 – Tag 11: Einführung in Arduinos](#tag-11-einführung-in-arduinos--22092026)
+  - [28.09.2026 – Tag 12: Schaltkreisdesign](#tag-12-schaltkreisdesign--28092026)
+  - [28.09.2026 – Tag 13: Schaltkreisdesign](#tag-13-schaltkreisdesign--28092026)
 </details>
 
+<details open>
+  <summary><strong>Oktober</strong></summary>
 
+  - [05.10.2026 – Tag 14: Schaltkreisdesign & Prototyp](#tag-14-schaltkreisdesign--05102026)
+  - [05.10.2026 – Tag 15: Schaltkreisdesign & Servo-Steuerung](#tag-15-schaltkreisdesign--05102026)
+  - [26.10.2026 – Tag 16: Forschen und Messdaten sammeln](#tag-16-forschen-und-messdaten-sammeln-am-fertigen-produkt--26102026)
+  - [27.10.2026 – Tag 17: App-Design](#tag-17-app-design--27102026)
+</details>
+
+<details open>
+  <summary><strong>November</strong></summary>
+
+  - [02.11.2026 – Tag 18: App-Design](#tag-18-app-design--02112026)
+  - [03.11.2026 – Tag 19: Internetverbindung](#tag-19-internetverbindung--03112026)
+  - [09.11.2026 – Tag 20: Bluetooth-Verbindung](#tag-20-bluetooth-verbindung--09112026)
+  - [10.11.2026 – Tag 21: Krank](#tag-21-krank--10112026)
+  - [16.11.2026 – Tag 22: Verbindung mit Arduino IoT Cloud Remote](#tag-22-verbindung-mit-arduino-iot-cloud-remote--16112026)
+  - [17.11.2026 – Tag 23: Verbindung mit Blynk (Zwischenstand)](#tag-23-verbindung-mit-blynk-zwischenstand--17112026)
+  - [23.11.2026 – Tag 24: Wechsel zu Blynk](#tag-24-wechsel-zu-blynk--23112026)
+  - [30.11.2026 – Tag 25: Verbesserung der Blynk-Verbindung](#tag-25-verbesserung-der-blynk-verbindung--30112026)
+</details>
+
+---
 ---
 ## Vorwort
 
