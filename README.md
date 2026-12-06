@@ -144,8 +144,6 @@ Heute haben wir uns den restlichen Videokurs weiter angesehen und haben im Ardui
 
 Da wir nun schon ein eher fundiertes Verständnis über Arduinos und ihre Programmiersprache haben, haben wir uns in Tinkercad am schaltkreisdesign versucht.
 
-<img src="Schaltkreisdesign">
-
 ## Tag 13: Schaltkreisdesign  28.09.2026
 
 Heute haben wir das Tinkercad Model weiterentwickelt und uns Powerbanks angeschaut um zu sehen, ob wir unser Projekt über Batterie laufen lassen können. 
