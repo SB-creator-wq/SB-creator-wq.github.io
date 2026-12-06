@@ -197,3 +197,13 @@ Heute haben wir das basis Modell unserer App mit Blynk zum laufen gebracht, dana
 ## Tag 23: Verbesserung der Blynk Verbindung 30.11.2026
 
 Heute haben wir versucht ein Schieberegler einzubauen, womit man die Masse an Essen ändern kann. Wir haben Fortschritte gemacht müssen aber noch an den Messungen für die jeweilige Grammanzahl an Essen machen.
+
+## Tag 24: Das Ende vom Projekt 6.12.2026
+
+Morgen müssen wir das Projekt abgeben. Wir haben es geschafft die Blynk Verbindung über den Code:
+
+#define BLYNK_TEMPLATE_ID "DEINE_TEMPLATE_ID"
+#define BLYNK_TEMPLATE_NAME "DEIN_TEMPLATE_NAME"
+#define BLYNK_AUTH_TOKEN "DEIN_AUTH_TOKEN"
+
+,zu errichten und konnten schließlich auch den Silber einfügen und Uhrzeitregler, die zu bestimmten Zeiten den Servo drehen. Das Projekt ist nicht perfekt, aber ein unserer Meinung nach sehr guter Beta-Stand.
